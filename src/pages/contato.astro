@@ -4,10 +4,16 @@ import Cartao from '../components/Cartao.astro';
 import { empresa } from '../data/empresa.js';
 ---
 
-<LayoutBase 
+<LayoutBase
+
 	titulo="Fale Conosco" 
 	descricao={`Entre em contato com a ${empresa.nome}.`}
 >
+            <img 
+				src="/images/sede_tecvicar.png" 
+				alt={`Sede da ${empresa.nome}`} 
+				class="sede-img" 
+			/>
 	<section class="secao">
 		<div class="container">
 			<div class="cabecalho-secao">
@@ -37,6 +43,20 @@ import { empresa } from '../data/empresa.js';
 </LayoutBase>
 
 <style>
+.sede-img {
+    width: auto;
+    height: clamp(200px, 40vw, 510px);
+    max-width: 100%;
+    display: block;
+    margin: 15px  auto 0;
+    object-fit: contain;
+
+    border: 3px solid transparent;
+    border-radius: 15px;
+    background: linear-gradient(#181C25, #181C25) padding-box,
+                linear-gradient(135deg, #30c8f6, #003CDB, #30c8f6) border-box;
+}
+
 	.cabecalho-secao {
 		margin-bottom: 3rem;
 	}
