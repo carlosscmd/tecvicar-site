@@ -51,10 +51,14 @@ import { empresa } from '../data/empresa.js';
     margin: 15px  auto 0;
     object-fit: contain;
 
-    border: 1px solid ;
+    border: 3px solid transparent;
     border-radius: 15px;
-    background: #fffff;
-}
+    background: linear-gradient(#181C25, #181C25) padding-box,
+                linear-gradient(135deg, #30c8f6, #003CDB, #30c8f6) border-box;
+				box-shadow: var(--sombra-cartao);
+		        transition: transform 0.2s ease, box-shadow 0.2s ease;
+};
+
 
 	.cabecalho-secao {
 		margin-bottom: 3rem;

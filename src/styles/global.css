@@ -27,8 +27,8 @@
   );
 
   --borda-raio: 8px;
-  --sombra-cartao: 0 4px 6px -1px rgb(20, 161, 182);
-  --sombra-cartao-hover: 0 10px 15px -3px rgba(23, 157, 246, 0.892);
+  --sombra-cartao: 0 4px 6px -1px  rgba(23, 157, 246, 0.892);
+  --sombra-cartao-hover: 0 10px 15px -3px rgb(20, 161, 182);
   --espacamento-secao: 4rem;
 }
 
