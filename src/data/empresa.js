@@ -40,14 +40,14 @@ export const empresa = {
       cargo: "CEO e Engenheiro de Software",
       foto: "/images/carlostecvicar.jpeg",
       alt: "Foto de Carlos Eduardo Cruz da Costa",
-      descricao: "fundador da TecVicar e atua como desenvolvedor Back-End. Amigo de Victor Emanoel, a quem conheceu durante o Ensino Médio, construiu com ele uma parceria baseada no interesse pela tecnologia, dando origem à TecVicar."
+      descricao: "Fundador da TecVicar e atua como desenvolvedor Back-End. Amigo de Victor Emanoel, a quem conheceu durante o Ensino Médio, construiu com ele uma parceria baseada no interesse pela tecnologia, dando origem à TecVicar."
     },
     {
       nome: "Victor Emanoel Oliveira Lopes",
       cargo: "Diretor de Tecnologia (CTO) & Co-fundador",
       foto: "/images/victortecvicar.jpeg",
       alt: "Foto Victor Emanoel Oliveira Lopes",
-      descricao: "co-fundador da TecVicar e atua como Diretor de Tecnologia (CTO).Amigo de Carlos Eduardo que compartilha com ele o sonho de inovar no mercado tecnológico, contribuindo com a liderança e o desenvolvimento de soluções digitais para a empresa."
+      descricao: "Co-fundador da TecVicar e atua como Diretor de Tecnologia (CTO).Amigo de Carlos Eduardo que compartilha com ele o sonho de inovar no mercado tecnológico, contribuindo com a liderança e o desenvolvimento de soluções digitais para a empresa."
     },
     {
       nome: "Jove Oliveira dos Santos",
